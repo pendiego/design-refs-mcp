@@ -1,0 +1,35 @@
+{
+  "name": "design-refs",
+  "version": "0.1.0",
+  "type": "module",
+  "description": "MCP server that ranks curated design-reference sites offline and fetches them on demand",
+  "author": "Diego Ruas (https://diegoruas.com.br)",
+  "contributors": [
+    "Miguel Valinho (https://www.miguelvalinho.com)"
+  ],
+  "license": "Apache-2.0",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pendiego/design-refs-mcp.git"
+  },
+  "homepage": "https://github.com/pendiego/design-refs-mcp#readme",
+  "bin": {
+    "design-refs": "src/server.mjs"
+  },
+  "scripts": {
+    "start": "node src/server.mjs",
+    "build:catalog": "node scripts/build-catalog.mjs",
+    "smoke": "node scripts/smoke.mjs",
+    "test": "node --test test/*.test.mjs",
+    "install-browser": "node node_modules/playwright-core/cli.js install chromium-headless-shell"
+  },
+  "engines": {
+    "node": ">=22.19.0"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "playwright-core": "^1.49.1",
+    "undici": "^8.14.1",
+    "zod": "^4.6.7"
+  }
+}
